@@ -1,0 +1,13 @@
+Channel,Name,Frequency,Modulation,CTCSS/DCS,Delay,Lockout,Priority
+1,NS NORFOLK DIST,161.1900,NFM,none,2,no,yes
+2,NS SUFFOLK YD 2,161.2500,NFM,none,2,no,no
+3,CSX PORTSMTH RD,160.5900,NFM,none,2,no,yes
+4,CSX FB DISPATCH,161.5200,NFM,none,2,no,no
+5,NS PORTLOCK RD,160.9500,NFM,none,2,no,no
+6,NS PORTLOCK CH2,161.2800,NFM,none,2,no,no
+7,NS LAMBERTS PT,161.3850,NFM,none,2,no,no
+8,NS MOW CONST 1,161.5650,NFM,none,2,no,no
+9,NPBL CH1 ROAD,160.9800,NFM,none,2,no,no
+10,NPBL CH2 YARD,160.9050,NFM,none,2,no,no
+11,NPBL CH3 SEC,160.8450,NFM,none,2,no,no
+12,C&A RAILROAD,160.7550,NFM,none,2,no,no
