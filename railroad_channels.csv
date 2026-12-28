@@ -1,5 +1,5 @@
 Channel,Name,Frequency,Modulation,CTCSS/DCS,Delay,Lockout,Priority
-1,NS NORFOLK DIST,161.1900,NFM,none,2,no,yes
+1,NS NORFOLK DIST,161.1900,NFM,none,2,no,no
 2,NS SUFFOLK YD 2,161.2500,NFM,none,2,no,no
 3,CSX PORTSMTH RD,160.5900,NFM,none,2,no,yes
 4,CSX FB DISPATCH,161.5200,NFM,none,2,no,no
